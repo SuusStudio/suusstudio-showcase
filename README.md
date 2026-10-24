@@ -62,13 +62,6 @@ A governed Campaign Intelligence Workspace that keeps Project Memory, multi-miss
 
 → [View the Content Intelligence OS V0.2 public-safe release case](./CONTENT_INTELLIGENCE_OS_V0_2.md)
 
-### Roblox Game Project
-**Status:** IN DEVELOPMENT · PUBLIC LAUNCH NOT CLAIMED
-
-An original interactive-world project built around exploration, progression, world design and repeatable game-system thinking. The project is shown publicly as active development, not as a released game.
-
-**World-build proof:** the project covers canonical scene geometry, camera routes, visual-system consistency and repeatable QA. Concept artwork is temporarily withheld from this public summary pending an intact source export and confirmation of publication rights.
-
 ### Minecraft · DelftV10 + SUUSSTUDIO™ Festival World
 **Status:** ACTIVE BUILD · COLLABORATIVE PROJECT
 
@@ -183,7 +176,7 @@ Internally verified proof points include:
 |---|---|
 | **AI Agent Engineering** | Agent architecture, tool boundaries, shared state, failure/recovery paths, evidence, human approval and governed release logic |
 | **AI & Prompt Engineering** | Structured prompt systems, reusable logic, locked inputs, evaluation criteria and consistency controls |
-| **Interactive worlds** | Roblox game-world development, Minecraft world building, cross-platform server integration and event-style interactive storytelling |
+| **Interactive worlds** | Minecraft world building, cross-platform server integration and event-style interactive storytelling |
 | **Multi-sensor evidence systems** | Observation normalization, evidence correlation, transparent confidence, provenance, conflicts, human review and auditability |
 | **Multi-agent AI systems** | Governed routing, shared run state, specialist roles, QA gates, targeted revision and evidence-aware execution |
 | **AI evaluation & training data** | Structured JSONL datasets, validation sets, evaluation scorecards and data-quality checks |
@@ -202,7 +195,6 @@ Internally verified proof points include:
 | **OfferGuard™** | Checkout evidence / price transparency / adversarial QA | PRIVATE VALIDATION CANDIDATE · RELEASE HOLD |
 | **Governed Execution Runtime V1.2** | Agent permissions / evidence freshness / admission evidence | PRIVATE DRAFT · SIMULATED OPERATORS · RELEASE HOLD |
 | **Content Intelligence OS V0.2** | Campaign intelligence / memory / decisions / asset lineage | FROZEN RELEASE PASS · PRIVATE IMPLEMENTATION |
-| **Roblox Game Project** | Interactive entertainment / world systems | IN DEVELOPMENT · PUBLIC LAUNCH NOT CLAIMED |
 | **Minecraft DelftV10 + SUUSSTUDIO™ Festival World** | Cross-platform world building / event storytelling | ACTIVE BUILD · COLLABORATIVE BUILD |
 | **Multi-Sensor Incident Pipeline V5.0** | Defence innovation / sensor evidence / governance | VERIFIED PROTOTYPE · CONTROLLED-EVALUATION READY |
 | **Creator Intelligence Network V2.0** | Multi-agent AI / governance / QA | VERIFIED PROTOTYPE · PRIVATE IMPLEMENTATION |
