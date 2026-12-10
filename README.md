@@ -8,6 +8,8 @@ I design **AI workflows, digital experiences and quality-control systems** that 
 
 ## Start here
 
+**Project case notes · December 2026:** [Explore 27 project summaries](./case-notes/README.md). Each note explains what the project is for and distinguishes a prototype, an archive or a concept from a released product.
+
 **For visitors and collaborators:** Explore this free, non-commercial portfolio of visual work, interactive worlds, AI systems and technical research. Projects here demonstrate methods and prototypes; SuusStudio does not sell services or accept paid bookings through this portfolio.
 
 **For recruiters and collaborators:** Explore demonstrated strengths in [AI Agent Engineering](./AI_AGENT_ENGINEERING.md), [Engineering Proof Points](./PROOF_POINTS.md) and the [Capability Matrix](./CAPABILITIES.md). Test counts are internal evidence for specific versions, not blanket production or external-certification claims.
